@@ -21,6 +21,11 @@ the cleaned files in `adhan/`), and the original below if that fails.
 The bundled voices (Nasser Al-Qatami's adhan, the default; Mishary Alafasy's Fajr adhan and dua) ship inside
 the app; their originals are listed in the app's `tool/audio/adhan_sources.json`.
 
+## Tafsir books (on demand: a surah's tafsir opened)
+
+Only from here: `https://elshoram974.github.io/mre_quran_global/tafsir/<book>/<surah>.json.gz`. Built from
+[Quranpedia.net](https://quranpedia.net)'s data; see `tafsir/README.md`. There is no second source.
+
 ## Printed Mushaf pages (on demand: a page opened, or the whole Mushaf downloaded)
 
 From the quran-ws/quran-svg project, release v1.1.1 (artwork: King Fahd Complex; ayah positions: Quran.ws).
