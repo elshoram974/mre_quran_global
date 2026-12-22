@@ -13,5 +13,6 @@ cannot be played correctly. Served at `https://elshoram974.github.io/mre_quran_g
 for each). The ID3 tag of the source, with its credit, is kept.
 
 **Credit and licence:** the recitation is mp3quran.net's file, credited to the reciter and to mp3quran.net in the
-app's licences page. mp3quran.net publishes no licence; the app's owner asks for written permission
-(`docs/PERMISSION_LETTERS_TO_SEND.md` in the app). To withdraw the copy, delete it and release the app without it.
+app's licences page. mp3quran.net publishes no licence. The letter asking for written permission is drafted in the
+app's `docs/PERMISSION_LETTERS_TO_SEND.md` (item 8), to be sent by the app's owner. To withdraw the copy, delete it and
+release the app without it.
