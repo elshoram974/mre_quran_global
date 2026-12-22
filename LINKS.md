@@ -28,6 +28,13 @@ dua after the adhan, the default dua) ship inside the app; their originals are l
 Only from here: `https://elshoram974.github.io/mre_quran_global/tafsir/<book>/<surah>.json.gz`. Built from
 [Quranpedia.net](https://quranpedia.net)'s data; see `tafsir/README.md`. There is no second source.
 
+## Recitations
+
+Streamed and downloaded from their own hosts (everyayah.com and mp3quran.net, listed in the app's
+`docs/RECITERS.md`), except one surah served only from here because the original cannot be sought correctly
+(`recitations/README.md`):
+`https://elshoram974.github.io/mre_quran_global/recitations/mahmoud-husary/r5/039.mp3`
+
 ## Printed Mushaf pages (on demand: a page opened, or the whole Mushaf downloaded)
 
 From the quran-ws/quran-svg project, release v1.1.1 (artwork: King Fahd Complex; ayah positions: Quran.ws).
