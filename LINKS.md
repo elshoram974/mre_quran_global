@@ -16,10 +16,12 @@ the cleaned files in `adhan/`), and the original below if that fails.
 | `makkah_ali_mullah_fajr` | https://archive.org/download/MakkahFajrAdhan6913SheikhAliMullah/Makkah%20Fajr%20Adhan%206-9-13%20Sheikh%20Ali%20Mullah.mp3 | `adhan/makkah_ali_mullah_fajr.m4a` (cleaned) |
 | `mansoor_zahrani_fajr` | https://raw.githubusercontent.com/abodehq/Athan-MP3/cf1a9dd4f1e5e10009439099c5af74479ad332c0/Sounds/Athan%20Mansoor%20Az-Zahrani.mp3 | `adhan/mansoor_zahrani_fajr.m4a` (cleaned) |
 | `malek_chebae_fajr` | https://raw.githubusercontent.com/abodehq/Athan-MP3/cf1a9dd4f1e5e10009439099c5af74479ad332c0/Sounds/Athan%20Al-fajer%20-%20Malek%20chebae.mp3 | `adhan/malek_chebae_fajr.m4a` (cleaned) |
-| `dua_after_adhan_shaarawy` (the dua after the adhan) | https://archive.org/download/AD3YA---SHEKH---METOLLYAL---SHA3RAWY---MP3---Qass--nabwy--MP3/1.MP3 | `adhan/dua_after_adhan_shaarawy.m4a` (cleaned) |
+| `dua_after_adhan_mishary` (the dua after the adhan) | the same file as `mishary_alafasy` above, from 3:55; it is a cut, so the app has no second address for it | `adhan/dua_after_adhan_mishary.m4a` (cut and cleaned; 143,511 bytes, SHA-256 `9fada8bda01ff8c498b038c415abb3286fa815c7d8e981ffe5202a60d89647f4`) |
+| `dua_after_adhan_shaarawy` (the dua after the adhan) | https://archive.org/download/AD3YA---SHEKH---METOLLYAL---SHA3RAWY---MP3---Qass--nabwy--MP3/1.MP3 | `adhan/dua_after_adhan_shaarawy.m4a` (cleaned). **Ships inside the app** since the version that bundles it, so newer versions never ask for it; **keep the file here**, versions before that download it from here |
 
-The bundled voices (Nasser Al-Qatami's adhan, the default; Mishary Alafasy's Fajr adhan and dua) ship inside
-the app; their originals are listed in the app's `tool/audio/adhan_sources.json`.
+The bundled voices (Nasser Al-Qatami's adhan, the default; Mishary Alafasy's Fajr adhan; Sheikh Al-Shaarawy's
+dua after the adhan, the default dua) ship inside the app; their originals are listed in the app's
+`tool/audio/adhan_sources.json`.
 
 ## Tafsir books (on demand: a surah's tafsir opened)
 
