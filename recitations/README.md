@@ -16,3 +16,52 @@ for each). The ID3 tag of the source, with its credit, is kept.
 app's licences page. mp3quran.net publishes no licence. The letter asking for written permission is drafted in the
 app's `docs/PERMISSION_LETTERS_TO_SEND.md` (item 8), to be sent by the app's owner. To withdraw the copy, delete it and
 release the app without it.
+
+## Repaired ayah files (`repairs/`)
+
+EveryAyah's file for these ayahs is empty, holds another ayah's words, or begins mid-shift, so the app asks here
+(D-230 in the app's `docs/DECISIONS.md`). Fetched and made 2026-12-24.
+
+- **Cut from the same reader's surah recording on mp3quran.net, without re-encoding** (the neighbouring ayah files
+  were found inside it to set the two ends): Ahmed Al-Ajamy (`https://cdn.mp3quran.net/audio/legacy/server10.mp3quran.net/ajm/128/`)
+  `029029`, `033050`, `034029`, `037020`, `074040`; Al-Minshawi with children
+  (`https://cdn.mp3quran.net/audio/muhammad-minshawi/r3/`) `002286`, `039006`, `056079`, `089030`; Fares Abbad
+  (`https://cdn.mp3quran.net/audio/fares-abbad/r1/`) `007007`; Yassin Al-Jazaery, Warsh
+  (`https://cdn.mp3quran.net/audio/yassen-jazairi/r1/`) `004012`, `004013`, `019030`, `019031`.
+- **Copied unchanged from the EveryAyah file that holds the words** (`https://everyayah.com/data/<folder>/`):
+  Al-Minshawi with children `056080`–`056086` (from `056079`–`056085`) and `089029` (from `089030`); Al-Jazaery
+  `004014` (from `004012`).
+- **The EveryAyah file with its start cut off, without re-encoding:** Al-Jazaery `012094` (it opened with the last
+  word of 12:93).
+
+**Credit and licence:** the recitations are EveryAyah's and mp3quran.net's files, credited in the app's licences
+page. Neither publishes a licence; the letters asking for written permission are in the app's
+`docs/PERMISSION_LETTERS_TO_SEND.md`. To withdraw a copy, delete it and release the app without its entry in
+`repaired_clips.dart`.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/029029.mp3` | 609,741 | `f56afbb2d8d86a6dd27e37dc2cf267219d5e8744191c8b4bcead0f5ffcf6a784` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/033050.mp3` | 1,449,317 | `2fe0cdfec841f8314ec8337fed21c365e35d067da830ab55a54b2aabbcf69960` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/034029.mp3` | 174,542 | `55b4c62e9981bbd3b67dc88e0dc00763b4e06f7aa01fc30951ef63e18a780e34` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/037020.mp3` | 117,072 | `5d97d01229691ff9c5a4d60e0be8b881029caa53bebe4beef2270663454e285a` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/074040.mp3` | 256,044 | `abeb115f75ede6c11df7ecf568ff5ee63dee28cd39a4dda4808fbcd8944a00b0` |
+| `repairs/Fares_Abbad_64kbps/007007.mp3` | 184,468 | `7653b1704fdfbd2c7fda5118ae52aa706fd1faa60661f391818461f2ca247173` |
+| `repairs/Minshawy_Teacher_128kbps/002286.mp3` | 2,001,650 | `e5d9de547e62072d00f6394d33e0bef0348d479bc47f92ff33560fc34e28465e` |
+| `repairs/Minshawy_Teacher_128kbps/039006.mp3` | 339,713 | `ebef51487973b354702a902f381e059ffd5a8cfa66add3cc73862c2db94394b7` |
+| `repairs/Minshawy_Teacher_128kbps/056079.mp3` | 432,473 | `f4bb7c4bc689e07e6b82bca93b43e427fd66baed84841974f7b2562cc0d4a6ca` |
+| `repairs/Minshawy_Teacher_128kbps/056080.mp3` | 187,802 | `d4c21cd4005aa4c7995eb04e27f15eec06876665afc4fb086d832ee985e68696` |
+| `repairs/Minshawy_Teacher_128kbps/056081.mp3` | 207,028 | `b3d6da5eb60b05aa43089d145426141feaa89db7177d63a6201be8c44d2e5d9e` |
+| `repairs/Minshawy_Teacher_128kbps/056082.mp3` | 217,059 | `6b8231a3b58e96dfa7bdd417e15d77d85f5bff5f30ce72b03bffd8baae01987f` |
+| `repairs/Minshawy_Teacher_128kbps/056083.mp3` | 196,997 | `3ba3e96116e947d1a27afcff9d2dd5f4427d368c24b207a6a2dbbff3b52d4fa5` |
+| `repairs/Minshawy_Teacher_128kbps/056084.mp3` | 203,267 | `e940eb776eb2991953bfad8feb093e4b35a6e7b1b05260502646ea6c9c7de59c` |
+| `repairs/Minshawy_Teacher_128kbps/056085.mp3` | 254,676 | `2282a41e99c524d9208773263f82cb4fda702b585b242cbce4c5c7af606c1494` |
+| `repairs/Minshawy_Teacher_128kbps/056086.mp3` | 250,078 | `f72fa3fbf310482b599eb5f32eafd5f3d17d380a5383dc5c3359c506346b1e67` |
+| `repairs/Minshawy_Teacher_128kbps/089029.mp3` | 116,749 | `cc86c8416befde659326e6a981280ba20dcc3bb3b3a543b09be7e69a09e7233c` |
+| `repairs/Minshawy_Teacher_128kbps/089030.mp3` | 130,029 | `1e93e3ea339c6bbf66c65ab86542351d024cb191e048bfa28440081fb7df8a39` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/004012.mp3` | 1,287,836 | `0f0c07bf2feabd1efe008f0f13079265e6465f2af329573c4720b91049c8207f` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/004013.mp3` | 238,940 | `5f42ac520e3ca6ba1e2ce80d5c840817f671f4f050cbdbb00cf221f6862f7dc3` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/004014.mp3` | 129,914 | `c236af63887419d2d9dc95ee5d23a5c620a489710fa383684cf8fae1a89e6a51` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/012094.mp3` | 60,726 | `93c2cdaab04f39a20eafdf5243148390c86bc94478ffafcbdea4c0600e879fea` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/019030.mp3` | 134,522 | `6b27cfe21634ee03669e3f7ad1dd8023bd5fa706978d91010869ba77619bab89` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/019031.mp3` | 152,390 | `02e08ac54491b4f1f0400d525c213cdc75e64abf3328fb91184c23714cb055ea` |
