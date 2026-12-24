@@ -27,10 +27,11 @@ EveryAyah's file for these ayahs is empty, holds another ayah's words, or begins
   `029029`, `033050`, `034029`, `037020`, `074040`; Al-Minshawi with children
   (`https://cdn.mp3quran.net/audio/muhammad-minshawi/r3/`) `002286`, `039006`, `056079`, `089030`; Fares Abbad
   (`https://cdn.mp3quran.net/audio/fares-abbad/r1/`) `007007`; Yassin Al-Jazaery, Warsh
-  (`https://cdn.mp3quran.net/audio/yassen-jazairi/r1/`) `004012`, `004013`, `019030`, `019031`, `012101`–`012111`.
+  (`https://cdn.mp3quran.net/audio/yassen-jazairi/r1/`) `004012`, `004013`, `009008`, `012101`–`012111`, `017025`, `019030`, `019031`, `019091`, `021038`, `021057`,
+  `026052`, `026106`, `026126`, `027038`, `028085`, `055062`, `055063`, `055075`, `056068`.
 - **Copied unchanged from the EveryAyah file that holds the words** (`https://everyayah.com/data/<folder>/`):
   Al-Minshawi with children `056080`–`056086` (from `056079`–`056085`) and `089029` (from `089030`); Al-Jazaery
-  `004014` (from `004012`).
+  `004014` (from `004012`), `027036` (from `027037`) and `027037` (from `027038`).
 - **The EveryAyah file with its start cut off, without re-encoding:** Al-Jazaery `012094` (it opened with the last
   word of 12:93).
 
@@ -41,11 +42,6 @@ page. Neither publishes a licence; the letters asking for written permission are
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/029029.mp3` | 609,741 | `f56afbb2d8d86a6dd27e37dc2cf267219d5e8744191c8b4bcead0f5ffcf6a784` |
-| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/033050.mp3` | 1,449,317 | `2fe0cdfec841f8314ec8337fed21c365e35d067da830ab55a54b2aabbcf69960` |
-| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/034029.mp3` | 174,542 | `55b4c62e9981bbd3b67dc88e0dc00763b4e06f7aa01fc30951ef63e18a780e34` |
-| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/037020.mp3` | 117,072 | `5d97d01229691ff9c5a4d60e0be8b881029caa53bebe4beef2270663454e285a` |
-| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/074040.mp3` | 256,044 | `abeb115f75ede6c11df7ecf568ff5ee63dee28cd39a4dda4808fbcd8944a00b0` |
 | `repairs/Fares_Abbad_64kbps/007007.mp3` | 184,468 | `7653b1704fdfbd2c7fda5118ae52aa706fd1faa60661f391818461f2ca247173` |
 | `repairs/Minshawy_Teacher_128kbps/002286.mp3` | 2,001,650 | `e5d9de547e62072d00f6394d33e0bef0348d479bc47f92ff33560fc34e28465e` |
 | `repairs/Minshawy_Teacher_128kbps/039006.mp3` | 339,713 | `ebef51487973b354702a902f381e059ffd5a8cfa66add3cc73862c2db94394b7` |
@@ -59,9 +55,15 @@ page. Neither publishes a licence; the letters asking for written permission are
 | `repairs/Minshawy_Teacher_128kbps/056086.mp3` | 250,078 | `f72fa3fbf310482b599eb5f32eafd5f3d17d380a5383dc5c3359c506346b1e67` |
 | `repairs/Minshawy_Teacher_128kbps/089029.mp3` | 116,749 | `cc86c8416befde659326e6a981280ba20dcc3bb3b3a543b09be7e69a09e7233c` |
 | `repairs/Minshawy_Teacher_128kbps/089030.mp3` | 130,029 | `1e93e3ea339c6bbf66c65ab86542351d024cb191e048bfa28440081fb7df8a39` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/029029.mp3` | 609,741 | `f56afbb2d8d86a6dd27e37dc2cf267219d5e8744191c8b4bcead0f5ffcf6a784` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/033050.mp3` | 1,449,317 | `2fe0cdfec841f8314ec8337fed21c365e35d067da830ab55a54b2aabbcf69960` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/034029.mp3` | 174,542 | `55b4c62e9981bbd3b67dc88e0dc00763b4e06f7aa01fc30951ef63e18a780e34` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/037020.mp3` | 117,072 | `5d97d01229691ff9c5a4d60e0be8b881029caa53bebe4beef2270663454e285a` |
+| `repairs/ahmed_ibn_ali_al_ajamy_128kbps/074040.mp3` | 256,044 | `abeb115f75ede6c11df7ecf568ff5ee63dee28cd39a4dda4808fbcd8944a00b0` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/004012.mp3` | 1,287,836 | `0f0c07bf2feabd1efe008f0f13079265e6465f2af329573c4720b91049c8207f` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/004013.mp3` | 238,940 | `5f42ac520e3ca6ba1e2ce80d5c840817f671f4f050cbdbb00cf221f6862f7dc3` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/004014.mp3` | 129,914 | `c236af63887419d2d9dc95ee5d23a5c620a489710fa383684cf8fae1a89e6a51` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/009008.mp3` | 256,462 | `fa616e6b600f83ed0d7ba7d6e6c3c878e50db3100dd1212ec587a6ce7994a0c6` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/012094.mp3` | 60,726 | `93c2cdaab04f39a20eafdf5243148390c86bc94478ffafcbdea4c0600e879fea` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/012101.mp3` | 273,075 | `45bc0afd1245b6604606bda18bd5222125fb08f57da423d10c3735c45f4a2ab4` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/012102.mp3` | 258,655 | `bb3a615f485f1a55316466f69aa302aeb2267b17d3df6f06c3e0a7fa03f6370d` |
@@ -74,5 +76,20 @@ page. Neither publishes a licence; the letters asking for written permission are
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/012109.mp3` | 380,596 | `12dccb1dba790765334503e9aec702332200b72857a741f7562056230a1cdafd` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/012110.mp3` | 468,994 | `528520b9139711a4aa98ac343d07e14e50de65c19ac0ca2a8457230f19c82959` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/012111.mp3` | 399,090 | `0692071562d13b98f3c37fa7e1f7326c6d84851cac98a4b25238daad2c31f1ae` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/017025.mp3` | 209,754 | `1742a73a3d34bbe7536fc89fc88a6eae7efff623f27f1a661ac8ea52169e3d9e` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/019030.mp3` | 134,522 | `6b27cfe21634ee03669e3f7ad1dd8023bd5fa706978d91010869ba77619bab89` |
 | `repairs/warsh/warsh_yassin_al_jazaery_64kbps/019031.mp3` | 152,390 | `02e08ac54491b4f1f0400d525c213cdc75e64abf3328fb91184c23714cb055ea` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/019091.mp3` | 57,408 | `bd56ff11e27948177c0e47d123ab46b40b380a91014776d4fae87f84f3e1365c` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/021038.mp3` | 101,294 | `ff47d097d8ac9463b2d63f060fa04bc4341118acbd6920de2857fbeedcc7c6f1` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/021057.mp3` | 118,222 | `2f6ed649d4ba930cdc839f20c7f7c88d3072a4c8beffb4ba56f7e0788ded653c` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/026052.mp3` | 354,264 | `081e369c507d1563ae6a978bdaa8bb9f8758216ad5accd18013643ac8ef7bf5a` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/026106.mp3` | 213,203 | `62f90d7f19c8f39b26262b254cba6807b550d099f66ab33bed3aafbdff7d286f` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/026126.mp3` | 104,115 | `7ac8ed95998e53b3f4cd0a1649428a34b42c46bb4f1136b031f2910571c65d68` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/027036.mp3` | 113,913 | `e984fcec3285462228b9a411c72fd5d0780440d5648add745c7f9b457a8fcc15` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/027037.mp3` | 77,446 | `cb94808c642af4edf97a25e00de7bc74309053cb53ad9b88fd5cd704bd20664a` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/027038.mp3` | 162,735 | `43662f2857b98e503a12d290fa7ce78d94a8e33b94fc9370f3f340e73084d1d3` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/028085.mp3` | 385,401 | `cb82b1d006d6be9adcd3c8832794b1eefc7b6540f055ca7737df4ffef7938b7c` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/055062.mp3` | 43,303 | `ed62d2e4ee9a0066ed351983d89b45c4ce9e24bc8a75453308b2c9bd4c32ac8a` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/055063.mp3` | 112,893 | `4cfe2a40c726f3bd61151c7e385eaf32a8447f5cf37ad27ef0d58ec4ea674f4b` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/055075.mp3` | 105,056 | `c326cca9299c3c804720f3edafb55b8bd5ed1b2dbb0c5674a3c9e299b07361dc` |
+| `repairs/warsh/warsh_yassin_al_jazaery_64kbps/056068.mp3` | 102,548 | `d40809a93afa93ac962f31ed580847eed35e745c685d3fb3eca7682023dd86b9` |
