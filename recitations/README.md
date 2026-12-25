@@ -32,6 +32,9 @@ EveryAyah's file for these ayahs is empty, holds another ayah's words, or begins
 - **Copied unchanged from the EveryAyah file that holds the words** (`https://everyayah.com/data/<folder>/`):
   Al-Minshawi with children `056080`–`056086` (from `056079`–`056085`) and `089029` (from `089030`); Al-Jazaery
   `004014` (from `004012`), `027036` (from `027037`) and `027037` (from `027038`).
+- **Az-Zukhruf 26 and 27 of Al-Minshawi with children** (made 2026-12-25): EveryAyah's `043026` holds 43:25 and its
+  `043027` holds 43:26, so `043026` is a copy of `043027` and `043027` is cut from the surah recording (588.376 to
+  599.540 s), without re-encoding.
 - **The EveryAyah file with its start cut off, without re-encoding:** Al-Jazaery `012094` (it opened with the last
   word of 12:93).
 
@@ -45,6 +48,8 @@ page. Neither publishes a licence; the letters asking for written permission are
 | `repairs/Fares_Abbad_64kbps/007007.mp3` | 184,468 | `7653b1704fdfbd2c7fda5118ae52aa706fd1faa60661f391818461f2ca247173` |
 | `repairs/Minshawy_Teacher_128kbps/002286.mp3` | 2,001,650 | `e5d9de547e62072d00f6394d33e0bef0348d479bc47f92ff33560fc34e28465e` |
 | `repairs/Minshawy_Teacher_128kbps/039006.mp3` | 339,713 | `ebef51487973b354702a902f381e059ffd5a8cfa66add3cc73862c2db94394b7` |
+| `repairs/Minshawy_Teacher_128kbps/043026.mp3` | 383,825 | `5d898f74ebf45b82fe62edb6729fbb5186d19ae91ce4eb73da48f8c5b78462b9` |
+| `repairs/Minshawy_Teacher_128kbps/043027.mp3` | 180,087 | `f4df57a3811c82e6e007d0e2b21f14c4a6f026b5dae9501dc158ce44915ddcf3` |
 | `repairs/Minshawy_Teacher_128kbps/056079.mp3` | 432,473 | `f4bb7c4bc689e07e6b82bca93b43e427fd66baed84841974f7b2562cc0d4a6ca` |
 | `repairs/Minshawy_Teacher_128kbps/056080.mp3` | 187,802 | `d4c21cd4005aa4c7995eb04e27f15eec06876665afc4fb086d832ee985e68696` |
 | `repairs/Minshawy_Teacher_128kbps/056081.mp3` | 207,028 | `b3d6da5eb60b05aa43089d145426141feaa89db7177d63a6201be8c44d2e5d9e` |
