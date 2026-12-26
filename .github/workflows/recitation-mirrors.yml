@@ -3,8 +3,6 @@
 name: Recitation mirrors
 
 on:
-  push:
-    branches: [claude/recitation-mirrors]
   workflow_dispatch:
 
 permissions:
