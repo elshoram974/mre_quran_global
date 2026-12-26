@@ -1,0 +1,35 @@
+# Publishes a second copy of the surah recordings that have no other fallback
+# (see .github/mirror_recitation.py).
+name: Recitation mirrors
+
+on:
+  push:
+    branches: [claude/recitation-mirrors]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        voice:
+          - abdulbasit-abdulsamad/r2
+          - ali-hudhaifi/r2
+          - ali-hudhaifi/r3
+          - ibrahim-dosari/r1
+          - mahmoud-husary/r3
+          - mahmoud-husary/r4
+          - mahmoud-husary/r5
+          - muftah-saltani/r1
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/mirror_recitation.py "$VOICE"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VOICE: ${{ matrix.voice }}
