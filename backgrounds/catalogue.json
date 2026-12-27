@@ -41,16 +41,16 @@
    "licence": "Public domain (U.S. National Park Service)"
   },
   {
-   "id": "milky_way",
+   "id": "stars",
    "category": "night",
-   "video": "night/milky_way.mp4",
-   "bytes": 1810723,
-   "sha256": "d6f54757993b9bac882d9a9effb2327ff824738df20d1d565b0cbc75fed2d2a1",
-   "seconds": 17.33,
-   "poster": "night/milky_way.jpg",
-   "posterBytes": 42776,
-   "posterSha256": "59d59a3200246a92a6a21fa92ead28ac57cbbddc73bfded8e6b2f5d63148cbbf",
-   "source": "https://npgallery.nps.gov/AssetDetail/fc47bab5-1b1a-421b-9cc0-5da6c640e395",
+   "video": "night/stars.mp4",
+   "bytes": 843648,
+   "sha256": "46de925b2cbc74898e43ca6e11efb047ec52d7b163af5d18f4c49747f1a05926",
+   "seconds": 8.29,
+   "poster": "night/stars.jpg",
+   "posterBytes": 24094,
+   "posterSha256": "77128e0d2e3b4d88f4cfae1b8878cda38e44046d3c2f7aa544b122f983459b8a",
+   "source": "https://npgallery.nps.gov/AssetDetail/97bf92a1-4921-42da-95b5-165fcb903def",
    "licence": "Public domain (U.S. National Park Service)"
   },
   {

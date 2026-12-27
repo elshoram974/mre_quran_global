@@ -17,7 +17,7 @@ frame to the first is no larger than the scene's own movement. The three `lightn
 made from photographs: the bolt is painted out for the dark and comes back in soft flashes, never more than two a second.
 None shows people or animals.
 
-Credits, though none is required: `milky_way` Betty Maya Foott, Colorado Plateau Dark Sky Cooperative; `lightning_far`
+Credits, though none is required: `stars` Ally O'Rullian; `lightning_far`
 Jennette Jurado; `aurora`, `aurora_lake` and `moon_clouds` S. Tevebaugh; all National Park Service.
 
 | File | Length | Size | Original | SHA-256 |
@@ -25,7 +25,7 @@ Jennette Jurado; `aurora`, `aurora_lake` and `moon_clouds` S. Tevebaugh; all Nat
 | `night/lightning.mp4` | 12.0 s | 0.4 MB | [source](https://npgallery.nps.gov/AssetDetail/6e73a105-7735-4428-9352-8f5aec8df3cc) | `86cae7a29da9597ee901df3563978e99f6d1e329b26b61ff08ee75bf839d98c8` |
 | `night/lightning_far.mp4` | 12.0 s | 0.3 MB | [source](https://npgallery.nps.gov/AssetDetail/1cb1bc83-155d-451f-6704-5f36a1c7f7c4) | `6537603b4397662011a1e92a184cb084432fa32dd437f83021baaad62e72cf31` |
 | `night/lightning_dusk.mp4` | 12.0 s | 0.4 MB | [source](https://npgallery.nps.gov/AssetDetail/5d394d04-155d-451f-67da-f74ac0dc73d0) | `e69a6a326adeecb79da6a5cfbc536dc2df3bfcbcb33a6f14c3a0ed5ba3c1f100` |
-| `night/milky_way.mp4` | 17.3 s | 1.8 MB | [source](https://npgallery.nps.gov/AssetDetail/fc47bab5-1b1a-421b-9cc0-5da6c640e395) | `d6f54757993b9bac882d9a9effb2327ff824738df20d1d565b0cbc75fed2d2a1` |
+| `night/stars.mp4` | 8.3 s | 0.8 MB | [source](https://npgallery.nps.gov/AssetDetail/97bf92a1-4921-42da-95b5-165fcb903def) | `46de925b2cbc74898e43ca6e11efb047ec52d7b163af5d18f4c49747f1a05926` |
 | `night/aurora.mp4` | 12.5 s | 0.9 MB | [source](https://npgallery.nps.gov/AssetDetail/f78abdc6-60e8-4518-a7af-f0955477b310) | `373e3d8786da30ae78e76b9ef3a017a1875248eec1b27af76fa4c670c1b6cf7b` |
 | `night/aurora_lake.mp4` | 10.0 s | 0.9 MB | [source](https://npgallery.nps.gov/AssetDetail/74708bc3-22d0-449b-a251-c00622e2282e) | `fbe05fecee47fca7527b1bc2aa3dd6573de522df6f1a16662be1d67e45e5ad4e` |
 | `night/moon_clouds.mp4` | 8.8 s | 0.6 MB | [source](https://npgallery.nps.gov/AssetDetail/e84f3145-eed5-4a84-a84a-b30ea48fe379) | `b1ea7498c06ffc015c271458f9774396dbf211654facf9101c05862c6f5c7894` |
