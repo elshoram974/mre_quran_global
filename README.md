@@ -9,6 +9,7 @@ branch `global` of `elshoram974/mre_quran_global` (`AppConfig.mediaBase` in the 
 | `recitations/` | A surah file of a recitation whose original cannot be sought correctly; sources and checksums in `recitations/README.md` | `https://elshoram974.github.io/mre_quran_global/recitations/<path>` |
 | `tafsir/` | Classical tafsirs from Quranpedia.net, a surah at a time, downloaded on demand; sources and versions in `tafsir/README.md` | `https://elshoram974.github.io/mre_quran_global/tafsir/<book>/<surah>.json.gz` |
 | `backgrounds/` | Portrait nature loops laid behind an ayah when it is shared as a video, by section, downloaded on demand; sources, licence and checksums in `backgrounds/README.md` | `https://elshoram974.github.io/mre_quran_global/backgrounds/<section>/<id>.mp4` |
+| `sounds/` | The original nature recordings the app's own sound loops are made from; not downloaded by the app; sources in `sounds/README.md` | |
 | `privacy/` | The privacy policy (Arabic and English) | `https://elshoram974.github.io/mre_quran_global/privacy/` |
 | `LINKS.md` | Every address the app downloads from | |
 
