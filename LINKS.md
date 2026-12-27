@@ -28,6 +28,11 @@ dua after the adhan, the default dua) ship inside the app; their originals are l
 Only from here: `https://elshoram974.github.io/mre_quran_global/tafsir/<book>/<surah>.json.gz`. Built from
 [Quranpedia.net](https://quranpedia.net)'s data; see `tafsir/README.md`. There is no second source.
 
+## Backgrounds for ayah videos (on demand: a background chosen)
+
+Only from here: `https://elshoram974.github.io/mre_quran_global/backgrounds/<section>/<id>.mp4`, listed in
+`backgrounds/catalogue.json`. The originals are the U.S. National Park Service's; see `backgrounds/README.md`.
+
 ## Recitations
 
 Streamed and downloaded from their own hosts (everyayah.com and mp3quran.net, listed in the app's
