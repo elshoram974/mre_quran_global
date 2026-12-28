@@ -17,11 +17,22 @@ frame to the first is no larger than the scene's own movement. The three `lightn
 made from photographs: the bolt is painted out for the dark and comes back in soft flashes, never more than two a second.
 None shows people or animals.
 
+The `majesty` loops are time-lapses of the Grand Canyon from the park's
+[b-roll](https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm): cloud shadows, seas of cloud and rain.
+
 Credits, though none is required: `stars` Ally O'Rullian; `lightning_far`
 Jennette Jurado; `aurora`, `aurora_lake` and `moon_clouds` S. Tevebaugh; all National Park Service.
 
 | File | Length | Size | Original | SHA-256 |
 |---|---|---|---|---|
+| `majesty/canyon_clouds.mp4` | 22.0 s | 2.4 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/144a7dfb-be84-4037-9e0e-6e1983ddab231080p.mp4) | `95543a809ab39803d31d0d5acac8fd36cedc8487c37b5d13614cc606452bc112` |
+| `majesty/canyon_shadows.mp4` | 22.0 s | 1.7 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/48415e02-695b-45b0-bb91-25a5cb1e7e961080p.mp4) | `622f85b99702a506be5e2665e6dc5e3e3247feae54ea488e6e5c3207ca3379d8` |
+| `majesty/canyon_rain.mp4` | 22.0 s | 1.3 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/1087279e-d7f9-4e5b-ac38-96dfb56bade51080p.mp4) | `4825d37f18ba901a79acaa1aa1d1ab512f3b4095f7284aab79f5bc31281cbf2a` |
+| `majesty/cloud_sea.mp4` | 20.0 s | 0.8 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/049d3565-8694-4964-a6cf-c6871f1992411080p.mp4) | `e1f5f97b05f82b8cd0ca41b51111eba27130f795e1b3de3ba51b4b4c8feaac40` |
+| `majesty/cloud_peaks.mp4` | 22.0 s | 1.4 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/c7aaa4dd-5a85-49c9-9f1f-1ccd0b5a2a5c1080p.mp4) | `f1ec73c1240cb7563a850fe5ad1618ac5661433388faf28435d63b3ba7ae3f2d` |
+| `majesty/cloud_river.mp4` | 20.0 s | 0.6 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/d89e5db8-8ad1-4745-b21d-d246b929f6f31080p.mp4) | `ba59fe5d76e583647adc426fe9bd7fe54306a5635ae8c86691a3d5a598b4cf4c` |
+| `majesty/canyon_sunrise.mp4` | 20.0 s | 0.4 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/0e1d6362-bacd-487e-99b4-6f8ba8ba2acf1080p.mp4) | `c408511c520e9a97cf070ffaf68dfb094fd044ef999dc6e1102842691b004fe1` |
+| `majesty/canyon_showers.mp4` | 18.0 s | 0.8 MB | [source](https://www.nps.gov/nps-audiovideo/audiovideo/e83a0c47-003e-4107-acef-095a2910f1231080p.mp4) | `e1a05c0171d050eac934ec9d0135cc73859f4e9191dab88f1d5154cb1dd3b76d` |
 | `night/lightning.mp4` | 12.0 s | 0.4 MB | [source](https://npgallery.nps.gov/AssetDetail/6e73a105-7735-4428-9352-8f5aec8df3cc) | `86cae7a29da9597ee901df3563978e99f6d1e329b26b61ff08ee75bf839d98c8` |
 | `night/lightning_far.mp4` | 12.0 s | 0.3 MB | [source](https://npgallery.nps.gov/AssetDetail/1cb1bc83-155d-451f-6704-5f36a1c7f7c4) | `6537603b4397662011a1e92a184cb084432fa32dd437f83021baaad62e72cf31` |
 | `night/lightning_dusk.mp4` | 12.0 s | 0.4 MB | [source](https://npgallery.nps.gov/AssetDetail/5d394d04-155d-451f-67da-f74ac0dc73d0) | `e69a6a326adeecb79da6a5cfbc536dc2df3bfcbcb33a6f14c3a0ed5ba3c1f100` |
